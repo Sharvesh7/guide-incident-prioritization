@@ -1,0 +1,15 @@
+# Virtual env and python cache
+venv/
+__pycache__/
+*.pyc
+
+# BIG DATASETS - DO NOT COMMIT
+data/cicids2017*
+data/*.parquet
+data/*.zip
+data/GUIDE_Train.*
+data/GUIDE_Test.*
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+SuspicionLevel,Category,ActionGrouped,EntityType,EvidenceRole,ThreatFamily,ResourceType,Roles,OSFamily,AntispamDirection,LastVerdict,CountryCode
+Suspicious,CommandAndControl,Block,Ip,Primary,Ransomware,Device,User,Windows,Inbound,NotReviewed,US
+NotSuspicious,Malware,Allow,Process,Secondary,Unknown,Device,User,Windows,Inbound,Benign,US
+Suspicious,Malware,Allow,Email,Primary,Phishing,Mailbox,User,Windows,Inbound,FalsePositive,US
+NotSuspicious,Spam,Allow,Email,Secondary,Unknown,Mailbox,User,Windows,Inbound,Benign,IN
+Suspicious,CommandAndControl,Block,Ip,Primary,Unknown,Device,User,Windows,Inbound,TruePositive,GB
